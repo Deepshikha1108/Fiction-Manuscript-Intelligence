@@ -1,0 +1,37 @@
+# Secrets and local config
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+build/
+
+# Generated output and caches
+out/
+.cache/
+*.sqlite
+*.db
+
+# Manuscripts and downloaded books (never commit; sample books are downloaded by script)
+data/samples/*
+!data/samples/.gitkeep
+*.epub
+*.docx
+*.pdf
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Notebooks checkpoints
+.ipynb_checkpoints/

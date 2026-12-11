@@ -1,0 +1,22 @@
+# Backlog
+
+- [x] Docker Desktop v29.10.1 + WSL2 working; `docker compose up -d db` gives a healthy Postgres 16 (checked 2026-12-11)
+- [ ] URL-escape the Postgres password in `Settings.database_url` (password contains `!`); do before Phase 4
+- [ ] Phase 0 left: start the API and call /health live; first commit; GitHub repo name + visibility; first CI run; fill in docs/phase-0.md notes
+- [ ] Optional: cap Docker's WSL memory (~2 GB) in .wslconfig if the 7.7 GB laptop struggles
+- [x] LLM provider: Gemini free-tier key for development (model gemini-3.5-flash-lite, tested); local Ollama kept as the fallback/privacy mode. Free-tier prompts may be used by Google: public-domain books only.
+- [ ] Check this key's real daily quota in Google AI Studio; re-test gemini-3.8-flash and gemma-4 (returned 503 once, probably overload)
+- [ ] Verify real model limits and capabilities (docs/llm-usage-plan.md, step 0); build router, cache, rate limiter, `manuscript quota` in Phase 3
+- [ ] Compare "relevant slice" vs "whole summary" prompts for audit questions
+- [ ] Add LLM_PROFILE privacy switch (public_domain | private_local)
+- [ ] Rotate the Gemini key at some point (it was pasted into a chat session)
+- [ ] Install Ollama, pull one small model, add a test that gets a reply (Phase 3)
+- [ ] Hardware is tight (7.7 GB RAM, no dedicated GPU, ~14 GB free disk): free disk space; consider SQLite instead of Docker Postgres until pgvector is needed (Phase 8)
+- [ ] Measure real seconds per scene on this laptop and record it in docs/phase-3.md
+- [ ] Add .docx/.pdf parsers; BookNLP swap-in; character-bible seeding
+- [ ] Calibrate audit rubric thresholds on 2-3 books
+- [ ] MK-01..05 extraction questions wait for Phase 10 vocabulary
+- [ ] Keycloak login (optional, last); k3s deployment
+- [ ] Gold set beyond 1 book
+- [ ] Pre-commit hook rejecting .env and large files
+- [ ] Decide what "work out" means for the forecast
