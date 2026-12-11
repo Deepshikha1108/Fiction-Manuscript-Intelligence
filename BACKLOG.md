@@ -10,7 +10,8 @@
 - [ ] Compare "relevant slice" vs "whole summary" prompts for audit questions
 - [ ] Add LLM_PROFILE privacy switch (public_domain | private_local)
 - [ ] Rotate the Gemini key at some point (it was pasted into a chat session)
-- [ ] Install Ollama, pull one small model, add a test that gets a reply (Phase 3)
+- [x] Automated LLM reply test: `tests/test_llm_live.py` (opt-in, `RUN_LIVE_LLM=1`); passed against gemini-3.5-flash-lite
+- [ ] Install Ollama, pull one small model, add the same kind of reply test for it (Phase 3)
 - [ ] Hardware is tight (7.7 GB RAM, no dedicated GPU, ~14 GB free disk): free disk space; consider SQLite instead of Docker Postgres until pgvector is needed (Phase 8)
 - [ ] Measure real seconds per scene on this laptop and record it in docs/phase-3.md
 - [ ] Add .docx/.pdf parsers; BookNLP swap-in; character-bible seeding

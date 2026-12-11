@@ -33,6 +33,7 @@ packages = ["src/manuscript"]
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["src"]
+markers = ["live: calls the real LLM; needs RUN_LIVE_LLM=1 and a key in .env"]
 
 [tool.ruff]
 line-length = 100
